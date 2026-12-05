@@ -1,6 +1,4 @@
 # Index-html-
-Pong game 
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
